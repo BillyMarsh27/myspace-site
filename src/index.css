@@ -50,7 +50,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   background: #fafafa;
   color: #111111;
-  background-color: #6c4423;
+  background-color: #3B2418;
   margin-top: -24px;
 }
 .page-shell {
@@ -65,9 +65,10 @@ body {
   padding: 48px 32px;
   /* border: 1px solid #e5e5e5; */
   /* box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04); */
-  margin-bottom: 600px;
+  /* margin-bottom: 600px; */
   width: 1000px;
-  background-color: #c0a189;
+  background-color: #F2E8DA;
+  height: 100%;
 }
 
 .torso h1 {
@@ -77,20 +78,23 @@ body {
 .auname {
    font-family: 'Amatic SC';
    text-align: left;
+   /* color: #8ec5ff; */
 }
 
 .discc {
   font-family: Arial, Helvetica, sans-serif;
   font-size: xx-large;
   font-weight: bold;
+  /* color: #8ec5ff; */
 }
 
 .disclaimer {
 text-align: left;
 font-family: 'Angkor';
+/* color: #8ec5ff; */
 }
 
-.poemdiv {
+/* .poemdiv {
   display: flex;
   gap: 32px;
   width: 100%;
@@ -111,14 +115,53 @@ font-family: 'Angkor';
   font-family: 'Aclonica';
   text-align: left;
   font-size: 15px;
-}
+} */
 
 .textp p {
   font-weight: 700;
 }
 
+.sepoemdiv {
+  /* width: 450px; */
+  margin: 50px 20px 20px 50px;
+  text-align: left;
+}
+
 .sepoem {
   font-family: 'Aclonica';
-  text-align: center;
+  text-align: left;
   font-size: 15px;
+  width: 450px;
+  /* color: #8ec5ff; */
+  
+  margin-bottom: 50px;
+}
+
+.thpoem {
+   font-family: 'Aclonica';
+  text-align: left;
+  font-size: 15px;
+  margin-bottom: 50px;
+  margin-left: 300px;
+}
+
+.fopoem {
+     font-family: 'Aclonica';
+  text-align: left;
+  font-size: 15px;
+  width: 450px;
+}
+
+.fipoem {
+    font-family: 'Aclonica';
+  text-align: left;
+  font-size: 15px;
+  width: 450px;
+}
+
+.sipoem {
+    font-family: 'Aclonica';
+  text-align: left;
+  font-size: 15px;
+  width: 450px;
 }
