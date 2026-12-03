@@ -1,5 +1,3 @@
-import longingImage from './images/longing.jpeg';
-
 export default function App() {
   return (
     <main className="page-shell " aria-label="Blank page">
