@@ -103,6 +103,9 @@ export default function App() {
           </p>
         </div>
 
+        <footer className="copyright">
+          © 2026 William Marsh. All rights reserved.
+        </footer>
       </div>
 
     </main>
