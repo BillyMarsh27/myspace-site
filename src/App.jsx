@@ -97,6 +97,12 @@ export default function App() {
             We both are the same. It never been in arctic, I never seen her.
             Yet we both crave for them... Just something strange pulls both of us. And kills us
           </p>
+          
+          <hr />
+
+          <p className="sepoem">
+            To a soul that truly loves and yearns, hell is not the greatest torment.
+          </p>
         </div>
 
       </div>

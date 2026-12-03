@@ -157,6 +157,7 @@ font-family: 'Angkor';
   text-align: left;
   font-size: 15px;
   width: 450px;
+  margin-left: 170px;
 }
 
 .sipoem {
@@ -164,4 +165,12 @@ font-family: 'Angkor';
   text-align: left;
   font-size: 15px;
   width: 450px;
+}
+
+.sepoem {
+    font-family: 'Aclonica';
+  text-align: left;
+  font-size: 15px;
+  width: 450px;
+  margin-left:170px;
 }
