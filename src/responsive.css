@@ -1,107 +1,82 @@
-/* Responsive layout for different screen sizes */
-
-@media (max-width: 1100px) {
-  .torso {
-    width: 90%;
-    padding: 40px 28px;
-    margin-bottom: 200px;
-  }
-
-  .poemdiv {
-    margin-left: 0;
-    max-width: 100%;
-  }
-}
-
-@media (max-width: 860px) {
+@media (max-width: 1000px) {
   .page-shell {
-    padding: 18px;
+    padding: 24px;
   }
 
   .torso {
-    width: 100%;
-    padding: 32px 20px;
-    margin-bottom: 140px;
+    padding: 40px 32px;
   }
 
-  .poemdiv {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    width: 100%;
+  .sepoemdiv {
+    max-width: 100%;
+    margin: 40px auto 0;
   }
 
-  .poemdiv p,
-  .alsopoem,
-  .poem {
-    width: 100%;
+  .sepoemdiv p {
+    width: min(100%, 620px);
+    margin-right: auto;
+    margin-left: auto;
   }
 
-  .auname {
-    text-align: center;
-    font-size: 3rem;
-  }
-
-  .disclaimer,
-  .textp {
-    font-size: 0.95rem;
+  .sepoemdiv > .sepoem,
+  .sepoemdiv > .fipoem,
+  .sepoemdiv > .thpoem {
+    margin-right: auto;
+    margin-left: auto;
   }
 }
 
-@media (max-width: 560px) {
-  body {
-    margin-top: 0;
-  }
-
+@media (max-width: 600px) {
   .page-shell {
     padding: 12px;
   }
 
   .torso {
-    padding: 24px 14px;
-    margin-bottom: 90px;
+    padding: 28px 20px;
+    border-radius: 4px;
   }
 
   .auname {
-    font-size: 2.4rem;
+    margin-bottom: 20px;
+    font-size: clamp(2.5rem, 12vw, 3.25rem);
+    text-align: center;
   }
 
   .discc {
-    font-size: 1.7rem;
+    font-size: clamp(1.5rem, 7vw, 1.9rem);
+    line-height: 1.2;
   }
 
-  .disclaimer,
-  .textp,
-  .poemdiv {
+  .disclaimer {
     font-size: 0.88rem;
-    line-height: 1.7;
+    line-height: 1.75;
   }
 
-  .poemdiv {
-    gap: 14px;
+  .sepoemdiv {
+    margin-top: 36px;
   }
 
-  .poemdiv p {
-    margin: 0;
+  .sepoemdiv p {
+    margin-bottom: 28px;
+    font-size: 0.93rem;
+    line-height: 1.8;
+  }
+
+  .sepoemdiv hr {
+    margin: 24px 0;
   }
 }
 
 @media (max-width: 380px) {
-  .auname {
-    font-size: 2rem;
-  }
-
-  .discc {
-    font-size: 1.4rem;
+  .page-shell {
+    padding: 8px;
   }
 
   .torso {
-    padding: 18px 12px;
+    padding: 24px 16px;
   }
 
-  .textp,
-  .disclaimer,
-  .poemdiv {
-    font-size: 0.8rem;
+  .disclaimer {
+    font-size: 0.84rem;
   }
 }

@@ -1,74 +1,82 @@
 /* aclonica-regular - latin */
 @font-face {
-  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-display: swap;
   font-family: 'Aclonica';
   font-style: normal;
   font-weight: 400;
-  src: url('./fonts/aclonica-v25-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('./fonts/aclonica-v25-latin-regular.woff2') format('woff2');
 }
 
 /* eagle-lake-regular - latin */
 @font-face {
-  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-display: swap;
   font-family: 'Eagle Lake';
   font-style: normal;
   font-weight: 400;
-  src: url('./fonts/eagle-lake-v26-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('./fonts/eagle-lake-v26-latin-regular.woff2') format('woff2');
 }
 
 /* angkor-regular - latin */
 @font-face {
-  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-display: swap;
   font-family: 'Angkor';
   font-style: normal;
   font-weight: 400;
-  src: url('./fonts/angkor-v35-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('./fonts/angkor-v35-latin-regular.woff2') format('woff2');
 }
 
 /* amatic-sc-regular - latin */
 @font-face {
-  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-display: swap;
   font-family: 'Amatic SC';
   font-style: normal;
   font-weight: 400;
-  src: url('./fonts/amatic-sc-v28-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('./fonts/amatic-sc-v28-latin-regular.woff2') format('woff2');
+}
+
+:root {
+  --page-background: #34231b;
+  --paper: #d4bea2;
+  --ink: #000000;
+  --soft-ink: #594333;
+  --moss: #865a36;
+  --rule: #ad9272;
 }
 
 * {
   box-sizing: border-box;
 }
 
-html, body, #root {
-  margin: 0;
+html,
+body,
+#root {
   min-height: 100%;
-  min-height: 100vh;
+  margin: 0;
 }
-
 
 body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background: #fafafa;
-  color: #111111;
-  background-color: #3B2418;
-  margin-top: -24px;
-}
-.page-shell {
   min-height: 100vh;
+  background: linear-gradient(145deg, #493124 0%, var(--page-background) 100%);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-shell {
   display: grid;
+  min-height: 100vh;
+  padding: clamp(16px, 4vw, 48px);
   place-items: center;
-  padding: 24px;
 }
 
 .torso {
+  width: 100%;
+  max-width: 1000px;
+  min-height: 100%;
+  padding: clamp(32px, 5vw, 56px) clamp(24px, 5vw, 48px);
+  background-color: var(--paper);
+  border-radius: 6px;
+  box-shadow: 0 18px 56px rgb(15 21 17 / 22%);
   text-align: center;
-  padding: 48px 32px;
-  /* border: 1px solid #e5e5e5; */
-  /* box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04); */
-  /* margin-bottom: 600px; */
-  width: 1000px;
-  background-color: #F2E8DA;
-  height: 100%;
 }
 
 .torso h1 {
@@ -76,101 +84,57 @@ body {
 }
 
 .auname {
-   font-family: 'Amatic SC';
-   text-align: left;
-   /* color: #8ec5ff; */
+  margin: 0 0 24px;
+  color: var(--moss);
+  font-family: 'Amatic SC', cursive;
+  font-size: clamp(2.8rem, 6vw, 4rem);
+  line-height: 1;
+  text-align: left;
 }
 
 .discc {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: xx-large;
-  font-weight: bold;
-  /* color: #8ec5ff; */
-}
-
-.disclaimer {
-text-align: left;
-font-family: 'Angkor';
-/* color: #8ec5ff; */
-}
-
-/* .poemdiv {
-  display: flex;
-  gap: 32px;
-  width: 100%;
-  max-width: 900px;
-  font-family: 'Aclonica';
-  text-align: left;
-  margin-top: 50px;
-  font-weight: 900;
-  margin-left: 45px;
-}
-
-.poemend {
-  text-align: center;
-  font-family: 'Aclonica';
-}
-
-.textp {
-  font-family: 'Aclonica';
-  text-align: left;
-  font-size: 15px;
-} */
-
-.textp p {
+  margin: 0 0 16px;
+  color: #000000;
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
   font-weight: 700;
 }
 
+.disclaimer {
+  margin: 0;
+  color:#000000;
+  font-family: 'Angkor', serif;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  text-align: left;
+}
+
 .sepoemdiv {
-  /* width: 450px; */
   margin: 50px 20px 20px 50px;
   text-align: left;
 }
 
-.sepoem {
-  font-family: 'Aclonica';
-  text-align: left;
-  font-size: 15px;
+.sepoemdiv p {
   width: 450px;
-  /* color: #8ec5ff; */
-  
-  margin-bottom: 50px;
+  margin: 0 0 50px;
+  color: var(--ink);
+  font-family: 'Aclonica', sans-serif;
+  font-size: 15px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
 }
 
-.thpoem {
-   font-family: 'Aclonica';
-  text-align: left;
-  font-size: 15px;
-  margin-bottom: 50px;
-  margin-left: 300px;
-}
-
-.fopoem {
-     font-family: 'Aclonica';
-  text-align: left;
-  font-size: 15px;
-  width: 450px;
-}
-
-.fipoem {
-    font-family: 'Aclonica';
-  text-align: left;
-  font-size: 15px;
-  width: 450px;
+.sepoemdiv > .sepoem,
+.sepoemdiv > .fipoem {
   margin-left: 170px;
 }
 
-.sipoem {
-    font-family: 'Aclonica';
-  text-align: left;
-  font-size: 15px;
-  width: 450px;
+.sepoemdiv > .thpoem {
+  margin-left: 300px;
 }
 
-.sepoem {
-    font-family: 'Aclonica';
-  text-align: left;
-  font-size: 15px;
-  width: 450px;
-  margin-left:170px;
+.sepoemdiv hr {
+  height: 1px;
+  margin: 32px 0;
+  border: 0;
+  background: var(--rule);
 }
