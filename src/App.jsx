@@ -12,12 +12,15 @@ export default function App() {
            I write them when Im bored or have an inspiration/idea. 
            I may not really express what I wanted to say anyways and 
            I know they look stupid and not always with ryhyme and I know poetry isn't all about ryhym but anyways I just 
-           can't explain more than this. At least they are real and not copied``
+           can't explain more than this. At least they are real and not copied`` 
+ 
 
-           <hr />
+           <br/>
 
-           please don't steal or copy and do NOT feed them to AI even though I know they aren't worth doing them but please if you want to use them somewhere, connect me on my socials : <br />
+           <p className="indisclaimer">
+            Please don't steal or copy and do NOT feed them to AI even though I know they aren't worth doing them but please if you want to use them somewhere, connect me on my socials : <br />
            Instagram : <a href="https://www.instagram.com/boyofsophia_/" target="_blank" rel="noopener noreferrer">click here</a> <br />
+           </p>
 
         </h4>
         {/* <div className="poemdiv">
@@ -104,7 +107,7 @@ export default function App() {
           
           <hr />
 
-          <p className="sepoem">
+          <p className="sepoem2">
             To a soul that truly loves and yearns, hell is not the greatest torment.
           </p>
         </div>

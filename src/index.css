@@ -123,13 +123,20 @@ body {
   overflow-wrap: anywhere;
 }
 
-.sepoemdiv > .sepoem,
+.sepoemdiv > .sepoem {
+  margin-left: 50px;
+}
+
 .sepoemdiv > .fipoem {
-  margin-left: 170px;
+  margin-left: 190px;
 }
 
 .sepoemdiv > .thpoem {
   margin-left: 300px;
+}
+
+.sepoemdiv > .sepoem2 {
+  margin-left: 190px;
 }
 
 .sepoemdiv hr {
